@@ -86,16 +86,24 @@ mat-radio-button {
 }
 
 .submitted-result {
-  margin-top: 12px;
-  padding: 12px 14px;
+  margin-top: 16px;
+  padding: 14px 16px;
   border-radius: 12px;
   background-color: var(--mat-sys-surface-container-high);
   color: var(--mat-sys-on-surface);
+  border: 1px solid var(--mat-sys-outline-variant);
 }
 
 .submitted-result p {
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.65;
+  font-size: 14px;
+  letter-spacing: 0.1px;
+}
+
+.submitted-result strong {
+  color: var(--mat-sys-on-surface);
+  font-weight: 600;
 }
 
 :host-context(body.dark-theme) .form-container {
@@ -105,4 +113,5 @@ mat-radio-button {
 :host-context(body.dark-theme) .submitted-result {
   background-color: var(--mat-sys-surface-container-high);
   color: var(--mat-sys-on-surface);
+  border-color: var(--mat-sys-outline);
 }

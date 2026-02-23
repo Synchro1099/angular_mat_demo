@@ -71,14 +71,14 @@
 
       <div class="submitted-result" [hidden]="!submitted">
         <p>
-          You have entered: <br>
-          Username: {{ formdata.value.userName }} <br>
-          Email: {{ formdata.value.email }} <br>
-          Password: {{ formdata.value.password }} <br>
-          Gender: {{ formdata.value.gender }} <br>
-          Address: {{ formdata.value.address }} <br>
-          Birth Date: {{ formdata.value.birthDate | date:'longDate' }} <br>
-          Angular Skill level: {{ formdata.value.angularSkillLevel }} <br>
+          <strong>You have entered:</strong> <br>
+          <strong>Username:</strong> {{ formdata.value.userName }} <br>
+          <strong>Email:</strong> {{ formdata.value.email }} <br>
+          <strong>Password:</strong> {{ formdata.value.password }} <br>
+          <strong>Gender:</strong> {{ formdata.value.gender }} <br>
+          <strong>Address:</strong> {{ formdata.value.address }} <br>
+          <strong>Birth Date:</strong> {{ formdata.value.birthDate | date:'longDate' }} <br>
+          <strong>Angular Skill level:</strong> {{ formdata.value.angularSkillLevel }} <br>
         </p>
       </div>
 
